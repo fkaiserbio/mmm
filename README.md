@@ -1,3 +1,5 @@
+
+
 # mmm
 The **M**acro**m**olecular **M**iner framework for the template-free and unsupervised detection of substructure similarity in biological structure data.
 
@@ -14,7 +16,7 @@ The biological function of proteins and nucleic acids, such as riboswitches or r
 - analyze trajectories to uncover the structurally most stable regions
 
 ### Dependencies
-The mmm software depends on the fabulous [SiNGA](https://github.com/cleberecht/singa) framework, available on [Maven Central](https://mvnrepository.com/artifact/de.bioforscher.singa).
+The mmm software requires Java 8 and depends on the fabulous [SiNGA](https://github.com/cleberecht/singa) framework, available on [Maven Central](https://mvnrepository.com/artifact/de.bioforscher.singa).
 
 ### Usage
 For detailed instructions on how to use mmm please refer to the [documentation](https://github.com/fkaiserbio/mmm/blob/master/DOCUMENTATION.md).
